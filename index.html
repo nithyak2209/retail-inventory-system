@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retail Inventory Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🛒 Retail Inventory Dashboard</h1>
+
+    <div class="scan-section">
+      <input id="scanInput" type="text" placeholder="Scan Barcode..." />
+      <button id="scanBtn">Scan</button>
+    </div>
+
+    <h2>Add New Product</h2>
+    <div class="add-section">
+      <input id="nameInput" type="text" placeholder="Product Name" />
+      <input id="qtyInput" type="number" placeholder="Quantity" />
+      <input id="barcodeInput" type="text" placeholder="Barcode" />
+      <button id="addBtn">Add Product</button>
+    </div>
+
+    <h2>📦 Current Stock</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Quantity</th>
+          <th>Barcode</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="stockTable"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
